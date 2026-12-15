@@ -53,8 +53,8 @@ async function getMaxLogAgeInDays(){
 
 async function getPDFRetention(){
     if(config == undefined){await init()}
-    if("PDFRetention" in config){
-        return config.PDFRetention;
+    if("pdfRetention" in config){
+        return config.pdfRetention;
     }else{
         return false;
     }

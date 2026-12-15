@@ -64,7 +64,7 @@ async function generatePrinterArray(){// extract alma printers from config to qu
 }//------------------------------------------------------------------------------------------
 
 async function puppeteerStartBrowser(){
-    puppetBrowser = await puppeteer.launch({headless: "new"})
+    puppetBrowser = await puppeteer.launch({headless: true})
     // Puppeteer sometimes closes when the last page is closed so the following page exists to prevent that
     puppetExtra = await puppetBrowser.newPage();
     
@@ -143,7 +143,7 @@ async function printLetter(input){
             orientation:localPrinter.orientation,
             scale:"fit"
         });
-        if(await !config.getPDFRetention()){await fs.unlink(filename)}
+        if(!(await config.getPDFRetention())){await fs.unlink(filename)}
     }
     await almaPrint.markAsPrinted(id);
     return

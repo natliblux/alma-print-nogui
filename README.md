@@ -9,7 +9,7 @@ This software is based on [Alma-print-daemon](https://github.com/ExLibrisGroup/a
 # Requirements
 
 - A computer or server running Windows (10/11/server2016/server2019/server2022)
-- A recent LTS version of nodejs (18 or higher)
+- A recent LTS version of nodejs (22.12 or higher)
 - Network access to ALMA API (direct or via proxy)
 - One or more locally defined printers (direct or network printers)
 
@@ -35,6 +35,8 @@ open CMD or Powershell and navigate to the place of installation
 ```cd alma-print-nogui```
 
 ```npm install```
+
+```npx puppeteer browsers install chrome``` (recent npm versions may block the install script that downloads Chrome; requires access to https://storage.googleapis.com)
 
 ## Variant 2
 
