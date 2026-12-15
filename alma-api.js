@@ -2,7 +2,7 @@
 
 //Modules:
 const fetch = require("node-fetch-commonjs");
-const httpsProxyAgent = require("https-proxy-agent");
+const { HttpsProxyAgent } = require("https-proxy-agent");
 const config = require("./config.js");
 const log = require("./log.js");
 
@@ -13,7 +13,7 @@ var proxyAgent;
 
 //Functions:
 async function initProxy(){
-    proxyAgent = new httpsProxyAgent(await config.getProxy());
+    proxyAgent = new HttpsProxyAgent(await config.getProxy());
 }//------------------------------------------------------------------------------------------
 
 async function request(method,request,body){

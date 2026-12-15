@@ -9,10 +9,10 @@
   "author": "Jean-Marie Thewes",
   "license": "GPL-3.0",
   "dependencies": {
-    "https-proxy-agent": "^5.0.1",
+    "https-proxy-agent": "^9.1.0",
     "node-fetch-commonjs": "^3.2.4",
-    "pdf-to-printer": "^5.6.0",
-    "puppeteer": "^19.11.1",
-    "winston": "^3.8.2"
+    "pdf-to-printer": "^5.8.1",
+    "puppeteer": "^26.1.0",
+    "winston": "^3.19.0"
   }
 }
